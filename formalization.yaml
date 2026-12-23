@@ -22,13 +22,25 @@ sources:
     type: "original-proof"
     relationship: "other"
     note: "Self-contained proof and Lean 4 formalization showing no finite non-complete chordal graph is minimally t-tough for 1 < t <= 2. Uses Dirac's chordal full-component lemma, a general leaf-separator edge isolation lemma (valid for all t > 1), and a minimal non-clique component dichotomy."
+  - title: "On minimally tough chordal graphs"
+    id: "https://arxiv.org/abs/2210.00383"
+    type: "paper"
+    location: "arXiv:2210.00383 (rev. Jul 2025)"
+    relationship: "background"
+    note: "C. Dallard, B. Fernandez, G. Y. Katona, M. Milanic, K. Varga. States Conjecture 1.2 (no minimally t-tough chordal graph for t > 1) and cites Katona-Varga for 1/2 < t <= 1."
+  - title: "Minimal toughness in subclasses of weakly chordal graphs"
+    id: "https://arxiv.org/abs/2603.05100"
+    type: "paper"
+    location: "arXiv:2603.05100 (Mar 2026)"
+    relationship: "background"
+    note: "J. P. Gollin, M. Milanic, L. Ogrin. Motivates the upstream Formal Conjectures entry."
   - title: "Formal Conjectures: Arxiv.«2603.05100».no_minimally_tough_chordal_above_one"
     id: "https://github.com/google-deepmind/formal-conjectures/blob/280e5a8/FormalConjectures/Arxiv/2603.05100/MinimallyToughChordal.lean"
     type: "formalization"
     location: "https://github.com/google-deepmind/formal-conjectures"
     relationship: "background"
     license: "Apache-2.0"
-    note: "Open conjecture targeted by this partial-result variant (1 < t <= 2)."
+    note: "Upstream Lean 4 statement of the open t > 1 conjecture and auxiliary definitions (SimpleGraph.IsChordal, Mathoverflow210811.{numComponents, IsTough, HasToughness, IsMinimallyTough})."
 
 status:
   scope: "partial_result"
@@ -39,9 +51,9 @@ status:
 automation:
   methods:
     - method: "agent"
-      models: ["Antigravity"]
+      models: ["Gemini (Antigravity agentic workflow; exact model revision unrecorded)"]
       framework: "Antigravity"
-      tool_setup: "Human-guided AI-assisted mathematical discovery and Lean 4 formalization compiled via Lake."
+      tool_setup: "Human-guided AI-assisted mathematical discovery, Python empirical stress-testing, and Lean 4.35.0-rc2 formalization compiled via Lake."
       cost:
         wall_time: "~2h"
         spend_usd: "subscription-based"
@@ -50,7 +62,7 @@ automation:
   notes: "Kernel-checked with Lean 4 (0 errors, 0 warnings, 0 sorry)."
 
 fidelity:
-  divergences: "Upstream guillemet-escaped namespace Arxiv.«2603.05100» is flattened to plain ASCII Arxiv2603_05100 so leanexport and comparator receive canonical Lean identifier components; all definitions (SimpleGraph.IsChordal, Mathoverflow210811.{numComponents, IsTough, HasToughness, IsMinimallyTough}) and the theorem signature are reproduced verbatim."
+  divergences: "All auxiliary definitions (SimpleGraph.IsChordal, Mathoverflow210811.{numComponents, IsTough, HasToughness, IsMinimallyTough}) are reproduced verbatim from google-deepmind/formal-conjectures (commit 280e5a8). Relative to the open upstream conjecture Arxiv.«2603.05100».no_minimally_tough_chordal_above_one (which quantifies over all t > 1), this project restricts the statement by adding the hypothesis t <= 2 (variants.le_two) and flattens the guillemet-escaped namespace Arxiv.«2603.05100» to plain ASCII Arxiv2603_05100 so leanexport and comparator receive canonical Lean identifier components."
 
 review:
   status: "self-assessed"

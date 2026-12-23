@@ -1,6 +1,6 @@
 # Proof: No Finite Non-Complete Chordal Graph Is Minimally $t$-Tough for $1 < t \le 2$
 
-**Status:** `CANDIDATE_NEW` (independently verified analytically and constructively stress-tested across 3,044+ chordal graphs with $1 < \tau(G) \le 2$; literature checked against `arXiv:2210.00383` [rev. Jul 2025] and `arXiv:2603.05100` [Mar 2026], both of which leave $t > 1$ open after Katona–Varga's $1/2 < t \le 1$).
+**Status:** `CANDIDATE_NEW` (kernel-verified in Lean 4 via `MinimallyToughChordal.lean` with 0 `sorry`, 0 warnings, and standard axioms `[propext, Classical.choice, Quot.sound]`, and constructively stress-tested via `src/verify.py` across chordal graphs with $1 < \tau(G) \le 2$; literature checked against `arXiv:2210.00383` [rev. Jul 2025] and `arXiv:2603.05100` [Mar 2026], both of which leave $t > 1$ open after Katona–Varga's $1/2 < t \le 1$).
 
 ---
 
