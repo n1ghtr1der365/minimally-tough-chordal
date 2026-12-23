@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv.2603.05100.no_minimally_tough_chordal_above_one.variants.le_two"
+  ],
+  "definition_names": [
+    "SimpleGraph.IsChordal",
+    "Mathoverflow210811.numComponents",
+    "Mathoverflow210811.IsTough",
+    "Mathoverflow210811.HasToughness",
+    "Mathoverflow210811.IsMinimallyTough"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

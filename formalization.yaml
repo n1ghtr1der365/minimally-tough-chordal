@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Minimally Tough Chordal Graphs (arXiv:2603.05100)"
+  description: >-
+    Lean 4 formalization proving that no finite non-complete chordal graph is
+    minimally t-tough for any 1 < t <= 2 (partial-result variant of
+    Arxiv.2603.05100.no_minimally_tough_chordal_above_one).
+  authors:
+    - "n1ghtr1der365"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "n1ghtr1der365"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C99"]
+
+sources:
+  - title: "Formal Conjectures: Arxiv.«2603.05100».no_minimally_tough_chordal_above_one"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/280e5a8/FormalConjectures/Arxiv/2603.05100/MinimallyToughChordal.lean"
+    type: "formalization"
+    location: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "background"
+    license: "Apache-2.0"
+    note: "Open conjecture targeted by this partial-result variant (1 < t <= 2)."
+
+status:
+  scope: "partial_result"
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Antigravity"]
+      framework: "Antigravity"
+      tool_setup: "Human-guided AI-assisted mathematical discovery and Lean 4 formalization compiled via Lake."
+      cost:
+        wall_time: "~2h"
+        spend_usd: "subscription-based"
+        hardware: "local machine"
+  spend_usd: "subscription-based"
+  notes: "Kernel-checked with Lean 4 (0 errors, 0 warnings, 0 sorry)."
+
+fidelity:
+  divergences: "none known; Challenge.lean reproduces upstream definitions and theorem signatures verbatim."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "n1ghtr1der365"
+  notes: "Verified zero sorry and standard axioms via Lean 4 kernel check."
+
+alignment:
+  namespace: "Arxiv.«2603.05100»"
+  statements:
+    - source: "FormalConjectures/Arxiv/2603.05100/MinimallyToughChordal.lean: no_minimally_tough_chordal_above_one (variant 1 < t <= 2)"
+      lean: "Arxiv.«2603.05100».no_minimally_tough_chordal_above_one.variants.le_two"
+      module: "Challenge"
+      status: "proved"
+      note: "Proves the conjecture for all 1 < t <= 2; full t > 2 remains open."

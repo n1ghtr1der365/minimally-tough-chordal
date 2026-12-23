@@ -27,6 +27,21 @@ References:
 
 ## Verification
 
+### 1. Lean 4 Kernel Verification (0 `sorry`, 0 warnings, standard axioms)
+
+The theorem `Arxiv.«2603.05100».no_minimally_tough_chordal_above_one.variants.le_two` is formalized and kernel-checked in Lean 4 (`v4.35.0-rc2` + Mathlib):
+- [`Challenge.lean`](Challenge.lean): Verbatim upstream definitions (`SimpleGraph.IsChordal`, `Mathoverflow210811.{numComponents, IsTough, HasToughness, IsMinimallyTough}`) and advertised theorem signature.
+- [`MinimallyToughChordal.lean`](MinimallyToughChordal.lean): Self-contained proof (Dirac's chordal full-component lemma, the all-$t>1$ Leaf-Separator Edge Isolation Lemma, and the minimal non-clique component dichotomy for $1 < t \le 2$).
+- [`Solution.lean`](Solution.lean): Re-exports `MinimallyToughChordal` with the exact declaration matching `Challenge.lean`.
+- Verified axioms: `[propext, Classical.choice, Quot.sound]` only.
+
+```bash
+lake exe cache get
+lake build MinimallyToughChordal Solution Challenge
+```
+
+### 2. Standalone Empirical Verifier
+
 Run the standalone zero-dependency verifier (checks sharpness examples $G_8, G_{10}$, constructively tests Theorem 1 on 750 chordal graphs with $1 < \tau(G) \le 2$, and runs planted-bug negative self-tests):
 
 ```bash

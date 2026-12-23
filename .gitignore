@@ -1,0 +1,9 @@
+.lake/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+scratch/
+EXPLAINER.md
+EXPLAINER.tex
+EXPLAINER.pdf
