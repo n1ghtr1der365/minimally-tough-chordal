@@ -18,6 +18,10 @@ classification:
   msc2020: ["05C99"]
 
 sources:
+  - title: "Leaf-separator edge isolation proof of no minimally t-tough chordal graphs for 1 < t <= 2"
+    type: "original-proof"
+    relationship: "other"
+    note: "Self-contained proof and Lean 4 formalization showing no finite non-complete chordal graph is minimally t-tough for 1 < t <= 2. Uses Dirac's chordal full-component lemma, a general leaf-separator edge isolation lemma (valid for all t > 1), and a minimal non-clique component dichotomy."
   - title: "Formal Conjectures: Arxiv.«2603.05100».no_minimally_tough_chordal_above_one"
     id: "https://github.com/google-deepmind/formal-conjectures/blob/280e5a8/FormalConjectures/Arxiv/2603.05100/MinimallyToughChordal.lean"
     type: "formalization"
