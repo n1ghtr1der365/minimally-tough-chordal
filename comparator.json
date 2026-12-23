@@ -2,7 +2,7 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Arxiv.2603.05100.no_minimally_tough_chordal_above_one.variants.le_two"
+    "Arxiv2603_05100.no_minimally_tough_chordal_above_one.variants.le_two"
   ],
   "definition_names": [
     "SimpleGraph.IsChordal",

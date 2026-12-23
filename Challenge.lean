@@ -9,7 +9,7 @@ public import Mathlib.Basic.Real.Basic
 @[expose] public section
 
 /-!
-# Advertised Statement: `Arxiv.«2603.05100».no_minimally_tough_chordal_above_one.variants.le_two`
+# Advertised Statement: `Arxiv2603_05100.no_minimally_tough_chordal_above_one.variants.le_two`
 
 No finite non-complete chordal graph is minimally $t$-tough for any $1 < t \le 2$.
 
@@ -60,7 +60,7 @@ def IsMinimallyTough (G : SimpleGraph V) (t : ℝ) : Prop :=
 
 end Mathoverflow210811
 
-namespace Arxiv.«2603.05100»
+namespace Arxiv2603_05100
 
 open SimpleGraph Mathoverflow210811
 
@@ -70,4 +70,4 @@ theorem no_minimally_tough_chordal_above_one.variants.le_two :
       ∀ t : ℝ, 1 < t → t ≤ 2 → ¬ IsMinimallyTough G t := by
   sorry
 
-end Arxiv.«2603.05100»
+end Arxiv2603_05100

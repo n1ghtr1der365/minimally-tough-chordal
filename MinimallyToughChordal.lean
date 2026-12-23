@@ -12,7 +12,7 @@ import Mathlib.Tactic.Linarith
 /-!
 # No Finite Non-Complete Chordal Graph Is Minimally $t$-Tough for $1 < t \le 2$
 
-This file proves `Arxiv.«2603.05100».no_minimally_tough_chordal_above_one.variants.le_two`:
+This file proves `Arxiv2603_05100.no_minimally_tough_chordal_above_one.variants.le_two`:
 no finite non-complete chordal graph $G$ is minimally $t$-tough for any $1 < t \le 2$.
 
 ## Architecture (reusable for future $t > 2$ extensions)
@@ -1526,7 +1526,7 @@ end MainProof
 
 end MinimallyToughChordal
 
-namespace Arxiv.«2603.05100»
+namespace Arxiv2603_05100
 
 open SimpleGraph Mathoverflow210811
 
@@ -1536,4 +1536,4 @@ theorem no_minimally_tough_chordal_above_one.variants.le_two :
       ∀ t : ℝ, 1 < t → t ≤ 2 → ¬ IsMinimallyTough G t :=
   fun _ _ _ hG _ ht1 ht2 => MinimallyToughChordal.no_minimally_tough_chordal_le_two hG ht1 ht2
 
-end Arxiv.«2603.05100»
+end Arxiv2603_05100

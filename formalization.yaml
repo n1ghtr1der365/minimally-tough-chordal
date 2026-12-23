@@ -50,7 +50,7 @@ automation:
   notes: "Kernel-checked with Lean 4 (0 errors, 0 warnings, 0 sorry)."
 
 fidelity:
-  divergences: "none known; Challenge.lean reproduces upstream definitions and theorem signatures verbatim."
+  divergences: "Upstream guillemet-escaped namespace Arxiv.«2603.05100» is flattened to plain ASCII Arxiv2603_05100 so leanexport and comparator receive canonical Lean identifier components; all definitions (SimpleGraph.IsChordal, Mathoverflow210811.{numComponents, IsTough, HasToughness, IsMinimallyTough}) and the theorem signature are reproduced verbatim."
 
 review:
   status: "self-assessed"
@@ -59,10 +59,10 @@ review:
   notes: "Verified zero sorry and standard axioms via Lean 4 kernel check."
 
 alignment:
-  namespace: "Arxiv.«2603.05100»"
+  namespace: "Arxiv2603_05100"
   statements:
     - source: "FormalConjectures/Arxiv/2603.05100/MinimallyToughChordal.lean: no_minimally_tough_chordal_above_one (variant 1 < t <= 2)"
-      lean: "Arxiv.«2603.05100».no_minimally_tough_chordal_above_one.variants.le_two"
+      lean: "Arxiv2603_05100.no_minimally_tough_chordal_above_one.variants.le_two"
       module: "Challenge"
       status: "proved"
       note: "Proves the conjecture for all 1 < t <= 2; full t > 2 remains open."
