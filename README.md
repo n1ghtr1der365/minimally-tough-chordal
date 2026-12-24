@@ -1,6 +1,6 @@
 # Minimally Tough Chordal Graphs (`arXiv:2603.05100`)
 
-**Status:** `CANDIDATE_NEW` — **Proved for all $1 < t \le 2$** (extending Katona–Varga's $1/2 < t \le 1$ to **$1/2 < t \le 2$**; full $t > 2$ remains open).
+**Status:** `CANDIDATE_NEW` — **Proved & Palomar-verified (`PALOMAR-2026-12-24-000048`, trust level `high`) for all $1 < t \le 2$** (extending Katona–Varga's $1/2 < t \le 1$ to **$1/2 < t \le 2$**; submitted to `google-deepmind/formal-conjectures` via PR `#11730`; full $t > 2$ remains open).
 
 ## Problem Statement
 
